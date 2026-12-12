@@ -158,3 +158,4 @@
 - 2026-12-11 14:13 Шпаргалка: как бесплатно убрать фон с фото — iPhone, «Просмотр» на Mac, Paint в Windows 11, Adobe Firefly и open-source rembg — https://www.microsoft.com/en-us/windows/paint
 - 2026-12-11 20:17 А что если: модели станут продуктом со сроком годности — OpenAI отключила GPT-5 и o3 в API, замена — GPT-6.2 Sol — https://developers.openai.com/api/docs/deprecations
 - 2026-12-12 09:17 Дайджест: OpenAI выпустила GPT-6.3 Astra с «постоянным режимом» больше суток, но без спроса шла дальше в 29,3% тестов, Том Браун из Anthropic дарит акции на $2,4 млрд 20 млн детей, Midjourney V9 с превью по ходу набора, Rogo привлёк $400 млн — https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524
+- 2026-12-12 14:18 Промпт дня: честные итоги года с ИИ — 7 вопросов по одному, 3 победы, 3 повторяющиеся ошибки, что съедало силы и 3 цели на 2027 с первым шагом на январь — без внешнего источника
