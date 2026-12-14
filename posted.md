@@ -164,3 +164,4 @@
 - 2026-12-13 14:12 Шпаргалка: свой ChatGPT на компе без интернета — Ollama, LM Studio, Jan, GPT4All, AnythingLLM и llama.cpp — https://ollama.com
 - 2026-12-13 20:17 А что если: ловушки для ИИ-хакеров — Tracebit подсунула атакующим агентам Tetris и NetHack, Qwen 3.8 Max проиграл в NetHack 104 минуты из 120, достигнутых целей на 21% меньше — https://agentic.tracebit.com/agents-play-games/
 - 2026-12-14 09:20 Дайджест: Anthropic опросила 490 074 пользователей Claude — 32% просят делать ИИ безопаснее, Gemini Notebook на Gemini 4 с минус 93% галлюцинаций, Rivian добавит в машины GPT-Live и Claude, Google Antigravity изнашивает SSD — до 210 ТБ записи — https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+- 2026-12-14 14:20 Эксперимент: эргономика рабочего места через ИИ — фото сбоку за работой, разбор монитора, стула, локтей и света, 3 правки без покупок и повторное фото через неделю — без внешнего источника
