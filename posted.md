@@ -198,3 +198,5 @@
 - 2026-12-24 20:15 ИИ облажался: Grammarly раздавал ИИ-советы от имени 279 тыс. реальных авторов без спроса (Стивен Кинг, Карл Саган) — владелец Superhuman заплатит до $3,5 млн по иску Джулии Энгвин — https://thenextweb.com/news/grammarly-settlement-superhuman-expert-review-ai-angwin
 - 2026-12-25 09:14 Дайджест: Things открыл доступ ChatGPT и Claude через MCP, Palo Alto Networks покупает Terra Security (~$550 млн, Calcalist), Z.ai выложила веса GLM-5.4 на 754 млрд параметров, Epoch AI: модель для MacBook Pro 48 ГБ догонит Claude Fable 5 к середине 2027 — https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
 - 2026-12-25 14:16 Шпаргалка: свой стикерпак в Telegram из одной фотки — встроенный редактор, персонаж в Gemini или ChatGPT, 6 эмоций сеткой, белый фон и вырезка, 512 px и бот @Stickers — https://core.telegram.org/stickers
+
+- 2026-12-25 20:18 А что если: бумага как бэкап от ИИ-хакеров — акции Xerox +111% за пять дней, Kodak возвращает микроплёнку на 500 лет, топ-менеджеры просят распечатывать критичные данные — https://stockanalysis.com/news/xerox-kodak-surge-cyberattack-paper-microfilm/
