@@ -200,3 +200,4 @@
 - 2026-12-25 14:16 Шпаргалка: свой стикерпак в Telegram из одной фотки — встроенный редактор, персонаж в Gemini или ChatGPT, 6 эмоций сеткой, белый фон и вырезка, 512 px и бот @Stickers — https://core.telegram.org/stickers
 
 - 2026-12-25 20:18 А что если: бумага как бэкап от ИИ-хакеров — акции Xerox +111% за пять дней, Kodak возвращает микроплёнку на 500 лет, топ-менеджеры просят распечатывать критичные данные — https://stockanalysis.com/news/xerox-kodak-surge-cyberattack-paper-microfilm/
+- 2026-12-26 09:15 Дайджест: суд Амстердама запретил продажи очков Ray-Ban Meta в Нидерландах, FlashCUA из Carnegie Mellon — open-source соперник Skydive (100 мс на шаг), Нью-Йорк требует помечать ИИ-фото квартир (штраф до $3500), Anthropic хранит данные Opus 5.6 в API 30 дней — https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns
